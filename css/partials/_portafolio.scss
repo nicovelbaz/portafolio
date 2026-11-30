@@ -1,0 +1,467 @@
+.main-portafolio{
+    padding-top: 15rem;
+    display: flex;
+    flex-direction: column;
+
+    .sec-j{
+        padding: 0 4rem 5rem 4rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4rem;
+
+        .sec-j1{
+            display: flex;
+            justify-content: start;
+            align-items: center;
+
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 500;
+                letter-spacing: .2rem;
+                color: $color8;
+                text-shadow: 1px 1px 50px white;
+                text-align: start;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color4;
+                font-weight: 500;
+            }
+        }
+        .sec-j2{
+            display: grid;
+            grid-template-areas: "j-1" "j-2" "j-3";
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+            column-gap: 2rem;
+            row-gap: 4rem;
+
+            .box{
+                display: grid;
+                grid-template-areas: "box-1 box-web" "box-2 box-web";
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr;
+                column-gap: 2rem;
+                
+                .box-1{
+                    grid-area: box-1;
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    padding: 2rem;
+                    border-radius: 1rem;
+                    border: 3px dotted rgb(74, 87, 89, 0);
+                    transition: all .3s ease-in-out;
+                    
+                    .box-img{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: start;
+                        align-items: start;
+                        gap: 1rem;
+                        img{
+                            height: 6rem;
+                        }
+                    }
+                    .box-titulo{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: start;
+
+                        .p1{
+                            font-family: 'Beatrix Antiqua', sans-serif;
+                            font-size: 2rem;
+                            text-align: start;
+                            color: $color8;
+                            
+                        }
+                        hr{
+                            width: 100%;
+                            height: 1px;
+                        }
+                        .p2{
+                            font-family: 'Caveat';
+                            font-size: 2rem;
+                            font-weight: 200;
+                            text-align: center; 
+                            color: $color8;
+                        }
+                    }
+                }
+                
+                .box-2{
+                    grid-area: box-2;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1rem;
+                    padding: 1rem;
+                    .p3, a{
+                        grid-area: p3;
+                        font-family: 'Fira Code', monospace;
+                        font-size: 1rem;
+                        font-weight: 200;
+                        text-align: justify;
+                        hyphens: auto;
+                        overflow-wrap: break-word;
+                        color: $color8;
+                        
+                        span{
+                            font-weight: 500;
+                        }
+
+                        a{
+                            text-decoration: none;
+                        }
+                        
+                    }
+                }
+
+                .box-web{
+                    grid-area: box-web;
+                    height: 100%;
+                    iframe{
+                        height: 100%;
+                        width: 100%;
+                        border-radius: 1rem;
+                        border: 3px dotted rgb(74, 87, 89, .2);   
+                    }
+                }
+            }
+            
+            .j-1{
+                grid-area: j-1;
+                .box-1{
+                    background-color: rgb(196, 173, 169, .5);
+                }
+                .box-2 .p3 a{
+                    &:hover{
+                        font-weight: 500;
+                        color: $color2;
+                    }
+                }
+            }
+            .j-2{
+                grid-area: j-2;
+                .box-1{
+                    background-color: rgb(208, 242, 217, .5);
+                }
+                .box-2 .p3 a{
+                    &:hover{
+                        font-weight: 500;
+                        color: $color4;
+                    }
+                }
+                
+            }
+            .j-3{
+                grid-area: j-3;
+                .box-1{
+                    
+                    background-color: rgb(138, 161, 144, .5);
+                }
+                .box-2 .p3 a{
+                    &:hover{
+                        font-weight: 500;
+                        color: $color6;
+                    }
+                }
+            }
+            .j-4{
+                grid-area: j-4;
+                .box-1{
+                    background-color: rgb(192, 153, 106, .5);
+                }
+                .box-2 .p3 a{
+                    &:hover{
+                        font-weight: 500;
+                        color: $color5;
+                    }
+                }
+            }
+        }
+    }
+
+    .sec-k{
+        padding: 8rem 4rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4rem;
+        background: rgb(169, 197, 176, .2);
+
+        .sec-k1{
+            display: flex;
+            justify-content: end;
+            align-items: center;
+
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 500;
+                letter-spacing: .2rem;
+                color: $color8;
+                text-shadow: 1px 1px 50px white;
+                text-align: end;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color5;
+                font-weight: 500;
+            }
+        }
+
+        .sec-k2{
+            grid-area: sec-k2;
+            display: grid;
+            grid-template-areas: "k-1 k-2 k-3 k-4";
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: auto;
+            gap: 2rem;
+
+            .box-wrap{
+                width: 100%;
+                height: 100%;
+                perspective: 1000px;
+                
+                .box{
+                    position: relative;
+                    width: 20rem;
+                    height: 32rem;
+                    border: 3px dotted rgb(74, 87, 89, 0);
+                    border-radius: 1rem;
+                    transform-style: preserve-3d;
+                    transition: transform 0.5s cubic-bezier(0.470, 0.000, 0.745, 0.715);
+                    
+                    .box-a, .box-b{
+                        position: absolute;
+                        inset: 0;
+                        backface-visibility: hidden;
+                        -webkit-backface-visibility: hidden;
+                        border-radius: 1rem;
+                        border: none;
+                        overflow: hidden;
+                    }
+    
+                    .box-a{
+                        padding: 1rem 2rem;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: start;
+                        align-items: center;
+                        gap: 1rem;
+    
+                        .box-img{
+                            display: flex;
+                            justify-content: center;
+                            img{
+                                object-fit: cover;
+                                height: 10rem;
+                            }
+                        }
+                        h4{
+                            font-family: 'Caveat';
+                            font-size: 2rem;
+                            text-align: center;
+                            color: $color8;
+                            border-bottom: 1px solid $color8;
+                            padding-bottom: .5rem;
+                        }
+                        .iconos{
+                            font-size: 2rem;
+                            color: $color8;
+                        }
+                        p{
+                            font-family: 'Fira Code', monospace;
+                            font-weight: 100;
+                            text-align: justify;
+                            overflow-wrap: break-word;
+                            hyphens: auto;
+                            color: $color8;
+                        }
+                    }
+    
+                    .box-b{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        transform: rotateY(180deg);
+                        
+                        a{
+                            height: 100%;
+                            width: 100%;
+                            background-repeat: no-repeat;
+                            background-size: cover;
+                            background-position: 50% 0;
+
+                        }
+                        .box-b-tienda{
+                            background-image: url("/img/prototipo-tienda.png");
+                        }
+                        .box-b-turismo{
+                            background-image: url("/img/prototipo-turismo.png");
+                        }
+                        .box-b-cafeteria{
+                            background-image: url("/img/prototipo-cafeteria.png");
+                        }
+                    }
+    
+                }
+                &:hover .box{
+                    transform: rotateY(180deg);
+                    background: white;
+                    border: 3px dotted rgb(74, 87, 89, .5);
+                }
+
+            }
+
+            .box-git{
+                width: 100%;
+                height: 100%;
+                border: 3px dotted rgb(74, 87, 89, 0);
+                border-radius: 1rem;
+                a{
+                    padding: 1rem 2rem;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 1rem;
+                    text-decoration: none;
+                    transition: all .3s ease-in-out;
+    
+                    .box-img{
+                        display: flex;
+                        justify-content: center;
+                        img{
+                            object-fit: cover;
+                            height: 10rem;
+                        }
+                    }
+                    
+                    h4{
+                        font-family: 'Caveat';
+                        font-size: 2rem;
+                        text-align: center;
+                        color: $color8;
+                        border-bottom: 1px solid $color8;
+                        padding-bottom: .5rem;
+                    }
+                    .iconos{
+                        font-size: 2rem;
+                        color: $color8;
+                    }
+                    .p2{
+                        font-family: 'Fira Code', monospace;
+                        font-weight: 100;
+                        text-align: justify;
+                        overflow-wrap: break-word;
+                        hyphens: auto;
+                        color: $color8;
+                    }
+                    .p3{
+                        font-weight: 400;
+                        color: $color8;
+                    }
+    
+                }
+                &:hover{
+                    background: transparent;
+                    border: 3px dotted rgb(74, 87, 89, .5);
+                }
+
+            }
+            
+
+            .k-1{
+                grid-area: k-1;
+                background-color: rgb(192, 153, 106, .5);
+            }
+            .k-2{
+                grid-area: k-2;
+                background-color: rgb(182, 179, 185, .5);
+            }
+            .k-3{
+                grid-area: k-3;
+                background-color: rgb(196, 173, 169, .5);
+            }
+            .k-4{
+                grid-area: k-4;
+                background-color: rgb(208, 242, 217, .5);
+            }
+        }
+    }
+    
+    .sec-l{
+        padding: 8rem 4rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4rem;
+
+        .sec-l1{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 500;
+                letter-spacing: .2rem;
+                color: $color8;
+                text-shadow: 1px 1px 50px white;
+                text-align: center;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color4;
+                font-weight: 500;
+            }
+        }
+
+        .sec-l2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+
+            img{
+                object-fit: cover;
+                height: 10rem;
+                width: 10rem;
+                padding: .5rem;
+                background: rgb(169, 197, 176, .2);
+                border-radius: 10rem;
+            }
+            .border-d{
+                border-radius: 1rem;
+            }
+        }
+    }
+}

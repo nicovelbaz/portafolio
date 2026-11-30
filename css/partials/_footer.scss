@@ -1,0 +1,91 @@
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+
+    .footer-a{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        .footer-a1{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: start;
+            p{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 1rem;
+                font-weight: 500;
+                letter-spacing: .1rem;
+            }
+            a{
+                font-family: 'Fira Code', monospace;
+                font-size: 1rem;
+                font-weight: 200;
+                text-decoration: none;
+                color: black;
+                &:hover{
+                    color: $color2;
+                }
+            }
+        }
+        .footer-a2{
+            display: flex;
+            flex-direction: column;
+            p{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 1rem;
+                font-weight: 500;
+                letter-spacing: .1rem;
+            }
+            a{
+                font-family: 'Fira Code', monospace;
+                font-size: 1rem;
+                font-weight: 200;
+                text-decoration: none;
+                color: black;
+                &:hover{
+                    color: $color2;
+                }
+            }
+        }
+    }
+    .footer-c{
+        display: flex;
+        align-content: center;
+        justify-content: end;
+        
+        a{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            gap: .2rem;
+            text-decoration: none;
+            color: $color8;
+            .s1{
+                font-family: 'Fira Code', monospace;
+                font-size: 2rem;
+                line-height: 2rem;
+                text-align: end;
+                width: 100%;
+            }          
+            .s2{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2rem;
+                font-weight: 100;
+                text-transform: uppercase;
+                text-align: end;
+                width: 100%;
+            }
+            .s3{
+                font-weight: 500;
+                text-align: end;
+                width: 100%;
+
+            }
+            
+        }
+    }
+}

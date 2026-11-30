@@ -1,0 +1,1463 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Fira+Code:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.cdnfonts.com/css/beatrix-antiqua");
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+* {
+  font-family: "Fira Code";
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  padding: 1rem 4rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: rgb(255, 255, 255);
+}
+.header .nav {
+  display: grid;
+  grid-template-areas: "divLogo divNav";
+  grid-template-columns: 1fr 2fr;
+}
+.header .nav .navLogo {
+  grid-area: divLogo;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.header .nav .navLogo a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: #4a5759;
+}
+.header .nav .navLogo a .s1 {
+  font-family: "Fira Code", monospace;
+  font-size: 2rem;
+  line-height: 2rem;
+}
+.header .nav .navLogo a .s2 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2rem;
+  font-weight: 100;
+  text-transform: uppercase;
+}
+.header .nav .navNav {
+  grid-area: divNav;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.header .nav .navNav ul {
+  display: flex;
+  justify-items: end;
+  gap: 3rem;
+}
+.header .nav .navNav ul li {
+  list-style-type: none;
+}
+.header .nav .navNav ul li a {
+  font-family: "Fira Code";
+  font-weight: 100;
+  font-size: 1rem;
+  font-style: none;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+  color: #3a3b3b;
+}
+.header .nav .navNav ul li a:hover {
+  font-weight: 600;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+.main {
+  padding-top: 5rem;
+}
+.main .sec-a {
+  height: 40rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(to top, rgba(182, 179, 185, 0.3) 50%, white 100%);
+}
+.main .sec-a .titulo {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  text-align: center;
+  color: #3a3b3b;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-a .titulo span {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 3rem;
+  font-weight: 200;
+  text-transform: none;
+  text-align: center;
+  color: #3a3b3b;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-a .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-a .texto-hover .letra-hover:hover {
+  color: #c4ada9;
+}
+.main .sec-b {
+  padding: 10rem 4rem;
+  display: grid;
+  grid-template-areas: "sec-b1 sec-b2";
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: auto;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.main .sec-b .sec-b1 {
+  grid-area: sec-b1;
+}
+.main .sec-b .sec-b1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2rem;
+  color: #4a5759;
+  text-shadow: 1px 1px 50px white;
+}
+.main .sec-b .sec-b1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-b .sec-b1 .texto-hover .letra-hover:hover {
+  color: #d0f2d9;
+  font-weight: 500;
+}
+.main .sec-b .sec-b2 {
+  grid-area: sec-b2;
+  display: grid;
+  grid-template-areas: "b-1 b-2 b-3";
+  justify-content: center;
+  gap: 2rem;
+}
+.main .sec-b .sec-b2 .box {
+  display: grid;
+  grid-template-areas: "b1-icon" "b1-titulo" "b1-texto";
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  padding: 1rem;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid rgba(74, 87, 89, 0.2);
+  border-radius: 1rem;
+}
+.main .sec-b .sec-b2 .box .b1-icon {
+  grid-area: b1-icon;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  font-size: 3rem;
+}
+.main .sec-b .sec-b2 .box .b1-icon .responsive {
+  height: 8rem;
+}
+.main .sec-b .sec-b2 .box .b1-icon .paleta {
+  height: 8rem;
+}
+.main .sec-b .sec-b2 .box .b1-icon .idea {
+  height: 8rem;
+}
+.main .sec-b .sec-b2 .box .b1-titulo {
+  grid-area: b1-titulo;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+.main .sec-b .sec-b2 .box .b1-titulo h4 {
+  font-family: "Caveat";
+  font-size: 2rem;
+  text-align: center;
+  color: #4a5759;
+  border-bottom: 1px solid #4a5759;
+  padding-bottom: 1rem;
+}
+.main .sec-b .sec-b2 .box .b1-texto {
+  grid-area: b1-texto;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  height: 8rem;
+}
+.main .sec-b .sec-b2 .box .b1-texto p {
+  font-family: "Fira Code";
+  font-size: 1rem;
+  font-weight: 200;
+  color: #4a5759;
+  padding-top: 1rem;
+  text-align: justify;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+.main .sec-b .sec-b2 .b-1 {
+  grid-area: b-1;
+  background-color: rgba(208, 242, 217, 0.5);
+  border: 3px dotted rgba(208, 242, 217, 0);
+}
+.main .sec-b .sec-b2 .b-1:hover {
+  background-color: transparent;
+  border: 3px dotted rgba(74, 87, 89, 0.2);
+}
+.main .sec-b .sec-b2 .b-2 {
+  grid-area: b-2;
+  background-color: rgba(182, 179, 185, 0.5);
+  border: 3px dotted rgba(182, 179, 185, 0);
+}
+.main .sec-b .sec-b2 .b-2:hover {
+  background-color: transparent;
+  border: 3px dotted rgba(74, 87, 89, 0.2);
+}
+.main .sec-b .sec-b2 .b-3 {
+  grid-area: b-3;
+  background-color: rgba(192, 153, 106, 0.5);
+  border: 3px dotted rgba(192, 153, 106, 0);
+}
+.main .sec-b .sec-b2 .b-3:hover {
+  background-color: transparent;
+  border: 3px dotted rgba(74, 87, 89, 0.2);
+}
+.main .sec-c {
+  padding: 10rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+  background: rgba(169, 197, 176, 0.1);
+}
+.main .sec-c .sec-c1 {
+  padding: 0 15rem;
+}
+.main .sec-c .sec-c1 h3, .main .sec-c .sec-c1 span {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 0.2rem;
+  font-weight: 300;
+  text-align: center;
+  line-height: 3rem;
+  color: #4a5759;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-c .sec-c1 span {
+  font-weight: 400;
+}
+.main .sec-c .sec-c1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-c .sec-c1 .texto-hover .letra-hover:hover {
+  color: #c4ada9;
+}
+.main .sec-c .sec-c2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-c .sec-c2 .btn {
+  padding: 1rem 6rem;
+  border: 3px dotted rgba(185, 143, 143, 0);
+  background-color: rgba(185, 143, 143, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 10rem;
+}
+.main .sec-c .sec-c2 .btn a {
+  font-family: "Fira Code";
+  font-size: 1.2rem;
+  font-weight: 200;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-c .sec-c2 .btn i {
+  font-size: 1.5rem;
+  color: white;
+}
+.main .sec-c .sec-c2 .btn:hover {
+  background-color: transparent;
+  border: 3px dotted rgba(74, 87, 89, 0.5);
+}
+.main .sec-c .sec-c2 .btn:hover a, .main .sec-c .sec-c2 .btn:hover i {
+  color: #4a5759;
+}
+.main .sec-d {
+  padding: 10rem 4rem 1rem 4rem;
+  display: grid;
+  grid-template-areas: "sec-d1 sec-d2";
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+}
+.main .sec-d .sec-d1 {
+  grid-area: sec-d1;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.main .sec-d .sec-d1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2rem;
+  color: #4a5759;
+  text-shadow: 1px 1px 50px white;
+}
+.main .sec-d .sec-d1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-d .sec-d1 .texto-hover .letra-hover:hover {
+  color: #b6b3b9;
+  font-weight: 500;
+}
+.main .sec-d .sec-d2 {
+  grid-area: sec-d2;
+  display: grid;
+  grid-template-areas: "d-1 d-2 d-3";
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  gap: 2rem;
+}
+.main .sec-d .sec-d2 .box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+  border-radius: 1rem;
+  border: 3px dotted rgba(74, 87, 89, 0);
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+}
+.main .sec-d .sec-d2 .box a {
+  text-decoration: none;
+  font-size: 2rem;
+  text-align: center;
+  color: #4a5759;
+  padding-bottom: 1rem;
+}
+.main .sec-d .sec-d2 .box a .box-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-d .sec-d2 .box a .box-img img {
+  height: 10rem;
+  width: 10rem;
+  object-fit: cover;
+  border-radius: 100%;
+  transition: all 0.2s ease-in-out;
+}
+.main .sec-d .sec-d2 .box a .p1 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  border-bottom: 1px solid #4a5759;
+}
+.main .sec-d .sec-d2 .box a .p2 {
+  font-family: "Caveat";
+  font-size: 2rem;
+}
+.main .sec-d .sec-d2 .box:hover {
+  border: 3px dotted rgba(74, 87, 89, 0.2);
+  border-radius: 1rem;
+  background: transparent;
+}
+.main .sec-d .sec-d2 .box:hover a .box-img .web-mujer {
+  background: rgba(208, 242, 217, 0.3);
+}
+.main .sec-d .sec-d2 .box:hover a .box-img .web-autocuidado {
+  background: rgba(182, 179, 185, 0.3);
+}
+.main .sec-d .sec-d2 .box:hover a .box-img .web-construccion {
+  background: rgba(196, 173, 169, 0.3);
+}
+.main .sec-d .sec-d2 .d-1 {
+  grid-area: d-1;
+  background-color: rgba(208, 242, 217, 0.5);
+}
+.main .sec-d .sec-d2 .d-2 {
+  grid-area: d-2;
+  background-color: rgba(182, 179, 185, 0.5);
+}
+.main .sec-d .sec-d2 .d-3 {
+  grid-area: d-3;
+  background-color: rgba(196, 173, 169, 0.5);
+}
+.main .sec-e {
+  padding: 1rem 4rem 10rem 4rem;
+  display: grid;
+  grid-template-areas: "sec-e2 sec-e1";
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: auto;
+  align-items: center;
+  gap: 4rem;
+}
+.main .sec-e .sec-e1 {
+  grid-area: sec-e1;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.main .sec-e .sec-e1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2rem;
+  color: #4a5759;
+  text-shadow: 1px 1px 50px white;
+  text-align: end;
+}
+.main .sec-e .sec-e1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-e .sec-e1 .texto-hover .letra-hover:hover {
+  color: #c4ada9;
+  font-weight: 500;
+}
+.main .sec-e .sec-e2 {
+  grid-area: sec-e2;
+  display: grid;
+  grid-template-areas: "e-1 e-2 e-3";
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  gap: 2rem;
+}
+.main .sec-e .sec-e2 .box {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  border: 3px dotted transparent;
+  border-radius: 1rem;
+  transition: all 0.3s ease-in-out;
+  padding: 1rem;
+}
+.main .sec-e .sec-e2 .box a {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-decoration: none;
+  color: #4a5759;
+  width: 100%;
+}
+.main .sec-e .sec-e2 .box a .box-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-e .sec-e2 .box a .box-img img {
+  object-fit: cover;
+  height: 10rem;
+  width: 10rem;
+  border-radius: 100%;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+}
+.main .sec-e .sec-e2 .box a .box-titulo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.main .sec-e .sec-e2 .box a .box-titulo h4 {
+  font-family: "Caveat";
+  font-size: 2rem;
+  text-align: center;
+  color: #4a5759;
+}
+.main .sec-e .sec-e2 .box a .box-texto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-e .sec-e2 .box a .box-texto ul li {
+  font-weight: 100;
+}
+.main .sec-e .sec-e2 .box a .box-texto p {
+  font-family: "Fira Code", monospace;
+  font-weight: 100;
+  text-align: justify;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  color: #4a5759;
+}
+.main .sec-e .sec-e2 .box:hover {
+  border: 3px dotted rgba(74, 87, 89, 0.5);
+  border-radius: 1rem;
+  background: transparent;
+}
+.main .sec-e .sec-e2 .box:hover img {
+  height: 10rem;
+  width: 10rem;
+  border-radius: 100%;
+}
+.main .sec-e .sec-e2 .box:hover .img-1 {
+  background-color: rgba(192, 153, 106, 0.3);
+}
+.main .sec-e .sec-e2 .box:hover .img-2 {
+  background-color: rgba(182, 179, 185, 0.5);
+}
+.main .sec-e .sec-e2 .box:hover .img-3 {
+  background-color: rgba(196, 173, 169, 0.5);
+}
+.main .sec-e .sec-e2 .e-1 {
+  grid-area: e-1;
+  background-color: rgba(192, 153, 106, 0.5);
+}
+.main .sec-e .sec-e2 .e-2 {
+  grid-area: e-2;
+  background-color: rgba(182, 179, 185, 0.5);
+}
+.main .sec-e .sec-e2 .e-3 {
+  grid-area: e-3;
+  background-color: rgba(196, 173, 169, 0.5);
+}
+.main .sec-f {
+  padding: 10rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  background: rgba(192, 153, 106, 0.1);
+}
+.main .sec-f .sec-f1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-f .sec-f1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  color: #4a5759;
+  text-align: center;
+}
+.main .sec-f .sec-f1 p {
+  font-family: "Caveat";
+  font-size: 3rem;
+  color: #4a5759;
+  text-align: center;
+}
+.main .sec-f .sec-f1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-f .sec-f1 .texto-hover .letra-hover:hover {
+  color: #d0f2d9;
+  font-weight: 500;
+}
+.main .sec-f .sec-f2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+.main .sec-f .sec-f2 .box {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  height: 14rem;
+  aspect-ratio: 1/1;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-f .sec-f2 .box h4 {
+  grid-area: h4;
+  font-family: "Caveat";
+  font-size: 2rem;
+  font-weight: 100;
+  transition: all 0.3s ease-in-out;
+  color: #4a5759;
+  text-align: center;
+}
+.main .sec-f .sec-f2 .box .div-texto {
+  grid-area: div-texto;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+}
+.main .sec-f .sec-f2 .box .div-texto p {
+  font-family: "Fira Code", monospace;
+  font-size: 1rem;
+  font-weight: 100;
+  text-align: center;
+  color: #4a5759;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-f .sec-f2 .f-1 {
+  background-color: rgba(196, 173, 169, 0.3);
+  border: 3px dotted transparent;
+  border-radius: 1rem;
+}
+.main .sec-f .sec-f2 .f-1:hover {
+  border: 3px dotted white;
+}
+.main .sec-f .sec-f2 .f-1:hover h4 {
+  font-weight: 600;
+}
+.main .sec-f .sec-f2 .f-1:hover p {
+  font-weight: 300;
+}
+.main .sec-f .sec-f2 .f-2 {
+  border: 3px dotted rgba(74, 87, 89, 0.3);
+  border-radius: 1rem;
+}
+.main .sec-f .sec-f2 .f-2:hover {
+  border: 3px dotted white;
+  background-color: rgba(192, 153, 106, 0.3);
+}
+.main .sec-f .sec-f2 .f-2:hover h4 {
+  font-weight: 600;
+}
+.main .sec-f .sec-f2 .f-2:hover p {
+  font-weight: 300;
+}
+.main .sec-f .sec-f2 .f-3 {
+  background-color: rgba(169, 197, 176, 0.3);
+  border: 3px dotted transparent;
+  border-radius: 1rem;
+}
+.main .sec-f .sec-f2 .f-3:hover {
+  border: 3px dotted white;
+}
+.main .sec-f .sec-f2 .f-3:hover h4 {
+  font-weight: 600;
+}
+.main .sec-f .sec-f2 .f-3:hover p {
+  font-weight: 300;
+}
+.main .sec-f .sec-f2 .f-4 {
+  border: 3px dotted rgba(74, 87, 89, 0.3);
+  border-radius: 1rem;
+}
+.main .sec-f .sec-f2 .f-4:hover {
+  border: 3px dotted white;
+  background-color: rgba(182, 179, 185, 0.3);
+}
+.main .sec-f .sec-f2 .f-4:hover h4 {
+  font-weight: 600;
+}
+.main .sec-f .sec-f2 .f-4:hover p {
+  font-weight: 300;
+}
+.main .sec-f .sec-f3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-f .sec-f3 .btn {
+  padding: 1rem 6rem;
+  background-color: rgba(192, 153, 106, 0.7);
+  border: 3px dotted rgba(185, 143, 143, 0);
+  border-radius: 10rem;
+}
+.main .sec-f .sec-f3 .btn a {
+  font-family: "Fira Code";
+  font-size: 1.2rem;
+  font-weight: 200;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+.main .sec-f .sec-f3 .btn:hover {
+  background-color: rgba(192, 153, 106, 0.7);
+  border: 3px dotted white;
+}
+.main .sec-f .sec-f3 .btn:hover a {
+  font-weight: 500;
+}
+.main .sec-g {
+  padding: 10rem 4rem;
+  display: grid;
+  grid-template-areas: "sec-g1 sec-g2" "sec-g3 sec-g3";
+  grid-template-columns: 1fr 3fr;
+  grid-template-rows: 1fr;
+  row-gap: 6rem;
+  column-gap: 2rem;
+}
+.main .sec-g .sec-g1 {
+  grid-area: sec-g1;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.main .sec-g .sec-g1 h3, .main .sec-g .sec-g1 span {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  text-align: start;
+  color: #4a5759;
+}
+.main .sec-g .sec-g1 h3 span, .main .sec-g .sec-g1 span span {
+  font-weight: 100;
+}
+.main .sec-g .sec-g1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main .sec-g .sec-g1 .texto-hover .letra-hover:hover {
+  color: #d0f2d9;
+  font-weight: 500;
+}
+.main .sec-g .sec-g2 {
+  grid-area: sec-g2;
+  display: grid;
+  grid-template-areas: "g1 g2 g3 g4";
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.main .sec-g .sec-g2 .box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 12rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  color: #4a5759;
+}
+.main .sec-g .sec-g2 .box h4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Caveat";
+  font-size: 2rem;
+  font-weight: 500;
+}
+.main .sec-g .sec-g2 .box .desc-g {
+  padding: 0.5rem;
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+.main .sec-g .sec-g2 .box .desc-g p {
+  font-family: "Fira Code";
+  font-size: 1rem;
+  font-weight: 100;
+  color: #4a5759;
+  text-align: start;
+  overflow-wrap: break-word;
+}
+.main .sec-g .sec-g2 .g1 {
+  grid-area: g1;
+  background-color: rgba(208, 242, 217, 0.3);
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes desaparecer {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+.main .sec-g .sec-g2 .g2 {
+  grid-area: g2;
+  background-color: rgba(182, 179, 185, 0.3);
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes desaparecer {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+.main .sec-g .sec-g2 .g3 {
+  grid-area: g3;
+  background-color: rgba(196, 173, 169, 0.3);
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes desaparecer {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+.main .sec-g .sec-g2 .g4 {
+  grid-area: g4;
+  background-color: rgba(192, 153, 106, 0.3);
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes desaparecer {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.main-conocenos {
+  padding: 10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.main-conocenos .div-bio {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 6rem;
+}
+.main-conocenos .div-bio .img-1 {
+  height: 15rem;
+  border-radius: 10rem;
+  opacity: 0.9;
+}
+.main-conocenos .div-bio .bio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.main-conocenos .div-bio .bio h1, .main-conocenos .div-bio .bio h2 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  text-align: center;
+  color: #a9c5b0;
+}
+.main-conocenos .div-bio .bio p, .main-conocenos .div-bio .bio span, .main-conocenos .div-bio .bio li {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 1.5rem;
+  text-align: justify;
+  overflow-wrap: break-word;
+  color: #4a5759;
+}
+.main-conocenos .div-bio .bio p span, .main-conocenos .div-bio .bio span span, .main-conocenos .div-bio .bio li span {
+  font-weight: 500;
+  color: #a9c5b0;
+}
+.main-conocenos .div-bio .bio .div-iconos {
+  padding-left: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  line-height: 0;
+}
+.main-conocenos .div-bio .bio .div-iconos .btn-iconos {
+  background: transparent;
+  border: none;
+}
+.main-conocenos .div-bio .bio .div-iconos .btn-iconos i {
+  font-size: 2.5rem;
+  color: #4a5759;
+  transition: all 0.2s ease-in-out;
+}
+.main-conocenos .div-bio .bio .div-iconos .btn-iconos:hover i {
+  color: #8aa190;
+}
+
+.tooltip .tooltip-inner {
+  padding: 1rem;
+  background: #a9c5b0;
+}
+
+.main-portafolio {
+  padding-top: 15rem;
+  display: flex;
+  flex-direction: column;
+}
+.main-portafolio .sec-j {
+  padding: 0 4rem 5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+.main-portafolio .sec-j .sec-j1 {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.main-portafolio .sec-j .sec-j1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2rem;
+  color: #4a5759;
+  text-shadow: 1px 1px 50px white;
+  text-align: start;
+}
+.main-portafolio .sec-j .sec-j1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main-portafolio .sec-j .sec-j1 .texto-hover .letra-hover:hover {
+  color: #b6b3b9;
+  font-weight: 500;
+}
+.main-portafolio .sec-j .sec-j2 {
+  display: grid;
+  grid-template-areas: "j-1" "j-2" "j-3";
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  column-gap: 2rem;
+  row-gap: 4rem;
+}
+.main-portafolio .sec-j .sec-j2 .box {
+  display: grid;
+  grid-template-areas: "box-1 box-web" "box-2 box-web";
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  column-gap: 2rem;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 {
+  grid-area: box-1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 3px dotted rgba(74, 87, 89, 0);
+  transition: all 0.3s ease-in-out;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 .box-img {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 1rem;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 .box-img img {
+  height: 6rem;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 .box-titulo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 .box-titulo .p1 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2rem;
+  text-align: start;
+  color: #4a5759;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 .box-titulo hr {
+  width: 100%;
+  height: 1px;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-1 .box-titulo .p2 {
+  font-family: "Caveat";
+  font-size: 2rem;
+  font-weight: 200;
+  text-align: center;
+  color: #4a5759;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-2 {
+  grid-area: box-2;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-2 .p3, .main-portafolio .sec-j .sec-j2 .box .box-2 a {
+  grid-area: p3;
+  font-family: "Fira Code", monospace;
+  font-size: 1rem;
+  font-weight: 200;
+  text-align: justify;
+  hyphens: auto;
+  overflow-wrap: break-word;
+  color: #4a5759;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-2 .p3 span, .main-portafolio .sec-j .sec-j2 .box .box-2 a span {
+  font-weight: 500;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-2 .p3 a, .main-portafolio .sec-j .sec-j2 .box .box-2 a a {
+  text-decoration: none;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-web {
+  grid-area: box-web;
+  height: 100%;
+}
+.main-portafolio .sec-j .sec-j2 .box .box-web iframe {
+  height: 100%;
+  width: 100%;
+  border-radius: 1rem;
+  border: 3px dotted rgba(74, 87, 89, 0.2);
+}
+.main-portafolio .sec-j .sec-j2 .j-1 {
+  grid-area: j-1;
+}
+.main-portafolio .sec-j .sec-j2 .j-1 .box-1 {
+  background-color: rgba(196, 173, 169, 0.5);
+}
+.main-portafolio .sec-j .sec-j2 .j-1 .box-2 .p3 a:hover {
+  font-weight: 500;
+  color: #a9c5b0;
+}
+.main-portafolio .sec-j .sec-j2 .j-2 {
+  grid-area: j-2;
+}
+.main-portafolio .sec-j .sec-j2 .j-2 .box-1 {
+  background-color: rgba(208, 242, 217, 0.5);
+}
+.main-portafolio .sec-j .sec-j2 .j-2 .box-2 .p3 a:hover {
+  font-weight: 500;
+  color: #b6b3b9;
+}
+.main-portafolio .sec-j .sec-j2 .j-3 {
+  grid-area: j-3;
+}
+.main-portafolio .sec-j .sec-j2 .j-3 .box-1 {
+  background-color: rgba(138, 161, 144, 0.5);
+}
+.main-portafolio .sec-j .sec-j2 .j-3 .box-2 .p3 a:hover {
+  font-weight: 500;
+  color: #c0996a;
+}
+.main-portafolio .sec-j .sec-j2 .j-4 {
+  grid-area: j-4;
+}
+.main-portafolio .sec-j .sec-j2 .j-4 .box-1 {
+  background-color: rgba(192, 153, 106, 0.5);
+}
+.main-portafolio .sec-j .sec-j2 .j-4 .box-2 .p3 a:hover {
+  font-weight: 500;
+  color: #c4ada9;
+}
+.main-portafolio .sec-k {
+  padding: 8rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+  background: rgba(169, 197, 176, 0.2);
+}
+.main-portafolio .sec-k .sec-k1 {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.main-portafolio .sec-k .sec-k1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2rem;
+  color: #4a5759;
+  text-shadow: 1px 1px 50px white;
+  text-align: end;
+}
+.main-portafolio .sec-k .sec-k1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main-portafolio .sec-k .sec-k1 .texto-hover .letra-hover:hover {
+  color: #c4ada9;
+  font-weight: 500;
+}
+.main-portafolio .sec-k .sec-k2 {
+  grid-area: sec-k2;
+  display: grid;
+  grid-template-areas: "k-1 k-2 k-3 k-4";
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  gap: 2rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap {
+  width: 100%;
+  height: 100%;
+  perspective: 1000px;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box {
+  position: relative;
+  width: 20rem;
+  height: 32rem;
+  border: 3px dotted rgba(74, 87, 89, 0);
+  border-radius: 1rem;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.47, 0, 0.745, 0.715);
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a, .main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 1rem;
+  border: none;
+  overflow: hidden;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a {
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a .box-img {
+  display: flex;
+  justify-content: center;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a .box-img img {
+  object-fit: cover;
+  height: 10rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a h4 {
+  font-family: "Caveat";
+  font-size: 2rem;
+  text-align: center;
+  color: #4a5759;
+  border-bottom: 1px solid #4a5759;
+  padding-bottom: 0.5rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a .iconos {
+  font-size: 2rem;
+  color: #4a5759;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-a p {
+  font-family: "Fira Code", monospace;
+  font-weight: 100;
+  text-align: justify;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  color: #4a5759;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b a {
+  height: 100%;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 0;
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b .box-b-tienda {
+  background-image: url("/img/prototipo-tienda.png");
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b .box-b-turismo {
+  background-image: url("/img/prototipo-turismo.png");
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b .box-b-cafeteria {
+  background-image: url("/img/prototipo-cafeteria.png");
+}
+.main-portafolio .sec-k .sec-k2 .box-wrap:hover .box {
+  transform: rotateY(180deg);
+  background: white;
+  border: 3px dotted rgba(74, 87, 89, 0.5);
+}
+.main-portafolio .sec-k .sec-k2 .box-git {
+  width: 100%;
+  height: 100%;
+  border: 3px dotted rgba(74, 87, 89, 0);
+  border-radius: 1rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a {
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a .box-img {
+  display: flex;
+  justify-content: center;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a .box-img img {
+  object-fit: cover;
+  height: 10rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a h4 {
+  font-family: "Caveat";
+  font-size: 2rem;
+  text-align: center;
+  color: #4a5759;
+  border-bottom: 1px solid #4a5759;
+  padding-bottom: 0.5rem;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a .iconos {
+  font-size: 2rem;
+  color: #4a5759;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a .p2 {
+  font-family: "Fira Code", monospace;
+  font-weight: 100;
+  text-align: justify;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  color: #4a5759;
+}
+.main-portafolio .sec-k .sec-k2 .box-git a .p3 {
+  font-weight: 400;
+  color: #4a5759;
+}
+.main-portafolio .sec-k .sec-k2 .box-git:hover {
+  background: transparent;
+  border: 3px dotted rgba(74, 87, 89, 0.5);
+}
+.main-portafolio .sec-k .sec-k2 .k-1 {
+  grid-area: k-1;
+  background-color: rgba(192, 153, 106, 0.5);
+}
+.main-portafolio .sec-k .sec-k2 .k-2 {
+  grid-area: k-2;
+  background-color: rgba(182, 179, 185, 0.5);
+}
+.main-portafolio .sec-k .sec-k2 .k-3 {
+  grid-area: k-3;
+  background-color: rgba(196, 173, 169, 0.5);
+}
+.main-portafolio .sec-k .sec-k2 .k-4 {
+  grid-area: k-4;
+  background-color: rgba(208, 242, 217, 0.5);
+}
+.main-portafolio .sec-l {
+  padding: 8rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+}
+.main-portafolio .sec-l .sec-l1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-portafolio .sec-l .sec-l1 h3 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.2rem;
+  color: #4a5759;
+  text-shadow: 1px 1px 50px white;
+  text-align: center;
+}
+.main-portafolio .sec-l .sec-l1 .texto-hover .letra-hover {
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+.main-portafolio .sec-l .sec-l1 .texto-hover .letra-hover:hover {
+  color: #b6b3b9;
+  font-weight: 500;
+}
+.main-portafolio .sec-l .sec-l2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.main-portafolio .sec-l .sec-l2 img {
+  object-fit: cover;
+  height: 10rem;
+  width: 10rem;
+  padding: 0.5rem;
+  background: rgba(169, 197, 176, 0.2);
+  border-radius: 10rem;
+}
+.main-portafolio .sec-l .sec-l2 .border-d {
+  border-radius: 1rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+}
+.footer .footer-a {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.footer .footer-a .footer-a1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: start;
+}
+.footer .footer-a .footer-a1 p {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.1rem;
+}
+.footer .footer-a .footer-a1 a {
+  font-family: "Fira Code", monospace;
+  font-size: 1rem;
+  font-weight: 200;
+  text-decoration: none;
+  color: black;
+}
+.footer .footer-a .footer-a1 a:hover {
+  color: #a9c5b0;
+}
+.footer .footer-a .footer-a2 {
+  display: flex;
+  flex-direction: column;
+}
+.footer .footer-a .footer-a2 p {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.1rem;
+}
+.footer .footer-a .footer-a2 a {
+  font-family: "Fira Code", monospace;
+  font-size: 1rem;
+  font-weight: 200;
+  text-decoration: none;
+  color: black;
+}
+.footer .footer-a .footer-a2 a:hover {
+  color: #a9c5b0;
+}
+.footer .footer-c {
+  display: flex;
+  align-content: center;
+  justify-content: end;
+}
+.footer .footer-c a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: #4a5759;
+}
+.footer .footer-c a .s1 {
+  font-family: "Fira Code", monospace;
+  font-size: 2rem;
+  line-height: 2rem;
+  text-align: end;
+  width: 100%;
+}
+.footer .footer-c a .s2 {
+  font-family: "Beatrix Antiqua", sans-serif;
+  font-size: 2rem;
+  font-weight: 100;
+  text-transform: uppercase;
+  text-align: end;
+  width: 100%;
+}
+.footer .footer-c a .s3 {
+  font-weight: 500;
+  text-align: end;
+  width: 100%;
+}
+
+/*# sourceMappingURL=style.css.map */

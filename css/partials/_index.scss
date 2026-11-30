@@ -1,0 +1,887 @@
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+.main{
+    padding-top: 5rem;
+    .sec-a{
+        height: 40rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        background: linear-gradient(to top, rgb(182, 179, 185, .3) 50%, white 100%);
+
+        .titulo{
+            font-family: 'Beatrix Antiqua', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            text-align: center;
+            color: $color7;
+            transition: all .3s ease-in-out;
+            
+            span{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 3rem;
+                font-weight: 200;
+                text-transform: none;
+                text-align: center;
+                color: $color7;
+                transition: all .3s ease-in-out;
+            }
+        }
+        
+
+        .texto-hover .letra-hover {
+            font: inherit;
+            letter-spacing: inherit;
+            line-height: inherit;
+            color: inherit;
+            transition: color 0.2s ease;
+        }
+
+        .texto-hover .letra-hover:hover {
+            color: $color5;
+        }
+    }
+
+    .sec-b{
+        padding: 10rem 4rem;
+        display: grid;
+        grid-template-areas: "sec-b1 sec-b2";
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: auto;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+
+        .sec-b1{
+            grid-area: sec-b1;
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 500;
+                letter-spacing: .2rem;
+                color: $color8;
+                text-shadow: 1px 1px 50px white;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color1;
+                font-weight: 500;
+            }
+        }
+
+        .sec-b2{
+            grid-area: sec-b2;
+            display: grid;
+            grid-template-areas: "b-1 b-2 b-3";
+            justify-content: center;
+            gap: 2rem;
+
+            .box{
+                display: grid;
+                grid-template-areas: "b1-icon" "b1-titulo" "b1-texto";
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                padding: 1rem;
+                transition: all .3s ease-in-out;
+                border: 1px solid rgb(74, 87, 89, .2);
+                border-radius: 1rem;
+
+                .b1-icon{
+                    grid-area: b1-icon;
+                    display: flex;
+                    justify-content: center;
+                    align-items: start;
+                    font-size: 3rem;
+
+                    .responsive{
+                        height: 8rem;
+                    }
+                    .paleta{
+                        height: 8rem;
+                    }
+                    .idea{
+                        height: 8rem;
+                    }
+                }
+                .b1-titulo{
+                    grid-area: b1-titulo;
+                    display: flex;
+                    justify-content: center;
+                    align-items: end;
+
+                    h4{
+                        font-family: 'Caveat';
+                        font-size: 2rem;
+                        text-align: center;
+                        color: $color8;
+                        border-bottom: 1px solid $color8;
+                        padding-bottom: 1rem;
+                    }
+                }
+                .b1-texto{
+                    grid-area: b1-texto;
+                    display: flex;
+                    justify-content: center;
+                    align-items: start;
+                    height: 8rem;
+                    p{
+                        font-family: 'Fira Code';
+                        font-size: 1rem;
+                        font-weight: 200;
+                        color: $color8;
+                        padding-top: 1rem;
+                        text-align: justify;
+                        hyphens: auto;
+                        overflow-wrap: break-word;
+                    }
+                }
+                
+            }
+            .b-1{
+                grid-area: b-1;
+                background-color: rgb(208, 242, 217, .5);
+                border: 3px dotted rgb(208, 242, 217, 0);
+                &:hover{
+                    background-color: transparent;
+                    border: 3px dotted rgb(74, 87, 89, .2);
+                }
+            }
+            .b-2{                
+                grid-area: b-2;
+                background-color: rgb(182, 179, 185, .5);
+                border: 3px dotted rgb(182, 179, 185, 0);
+                &:hover{
+                    background-color: transparent;
+                    border: 3px dotted rgb(74, 87, 89, .2);
+                }
+            }
+            .b-3{
+                grid-area: b-3;
+                background-color: rgb(192, 153, 106, .5);
+                border: 3px dotted rgb(192, 153, 106, 0);
+                &:hover{
+                    background-color: transparent;
+                    border: 3px dotted rgb(74, 87, 89, .2);
+                }
+            }
+        }
+    }
+
+    .sec-c{
+        padding: 10rem 4rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6rem;
+        background: rgb(169, 197, 176, .1);
+
+        .sec-c1{
+            padding: 0 15rem;
+
+            h3, span{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                letter-spacing: .2rem;
+                font-weight: 300;
+                text-align: center;
+                line-height: 3rem;
+                color: $color8;
+                transition: all .3s ease-in-out;
+            }
+            span{
+                font-weight: 400;
+            }
+
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color5;
+            }
+        }
+
+        .sec-c2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .btn{
+                padding: 1rem 6rem;
+                border: 3px dotted rgb(185, 143, 143, 0);
+                background-color: rgb(185, 143, 143, .5);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 1rem;
+                border-radius: 10rem;
+                a{
+                    font-family: 'Fira Code';
+                    font-size: 1.2rem;
+                    font-weight: 200;
+                    letter-spacing: .2rem;
+                    text-transform: uppercase;
+                    text-decoration: none;
+                    color: white;
+                    transition: all .3s ease-in-out;
+                }
+                i{
+                    font-size: 1.5rem;
+                    color: white;
+                }
+                &:hover{
+                    background-color: transparent;
+                    border: 3px dotted rgb(74, 87, 89, .5);
+                    a, i{
+                        color: $color8;
+                    }
+                }
+            }
+        }
+    }
+    
+    .sec-d{
+        padding: 10rem 4rem 1rem 4rem;
+        display: grid;
+        grid-template-areas: "sec-d1 sec-d2";
+        justify-content: space-between;
+        align-items: center;
+        gap: 4rem;
+
+        .sec-d1{
+            grid-area: sec-d1;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 500;
+                letter-spacing: .2rem;
+                color: $color8;
+                text-shadow: 1px 1px 50px white;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color4;
+                font-weight: 500;
+            }
+        }
+        .sec-d2{
+            grid-area: sec-d2;
+            display: grid;
+            grid-template-areas: "d-1 d-2 d-3";
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 1fr;
+            gap: 2rem;
+
+            .box{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 3rem;
+                border-radius: 1rem;
+                border: 3px dotted rgb(74, 87, 89, 0);
+                transition: all .3s ease-in-out;
+                width: 100%;
+                
+                a{
+                    text-decoration: none;
+                    font-size: 2rem;
+                    text-align: center;
+                    color: $color8;
+                    padding-bottom: 1rem;
+
+                    .box-img{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        img{
+                            height: 10rem;
+                            width: 10rem;
+                            object-fit: cover;
+                            border-radius: 100%;
+                            transition: all .2s ease-in-out;
+                        }
+                    }    
+                    
+                    .p1{
+                        font-family: 'Beatrix Antiqua', sans-serif;
+                        border-bottom: 1px solid $color8;
+                        
+                    }
+                    .p2{
+                        font-family: 'Caveat';
+                        font-size: 2rem;
+                    }
+
+                }
+                &:hover{
+                    border: 3px dotted rgb(74, 87, 89, .2);
+                    border-radius: 1rem;
+                    background: transparent;
+    
+                    a{
+                        .box-img{
+                            .web-mujer{
+                                background: rgb(208, 242, 217, .3);
+                            }
+                            .web-autocuidado{
+                                background: rgb(182, 179, 185, .3);
+                            }
+                            .web-construccion{
+                                background: rgb(196, 173, 169, .3);
+                            }
+                        }
+    
+                    }
+    
+                }
+            }
+
+
+            .d-1{
+                grid-area: d-1;
+                background-color: rgb(208, 242, 217, .5);
+            }
+            .d-2{
+                grid-area: d-2;
+                background-color: rgb(182, 179, 185, .5);
+            }
+            .d-3{
+                grid-area: d-3;
+                background-color: rgb(196, 173, 169, .5);
+            }
+        }
+    }
+
+    .sec-e{
+        padding: 1rem 4rem 10rem 4rem;
+        display: grid;
+        grid-template-areas: "sec-e2 sec-e1";
+        grid-template-columns: 3fr 1fr;
+        grid-template-rows: auto;
+        align-items: center;
+        gap: 4rem;
+
+        .sec-e1{
+            grid-area: sec-e1;
+            display: flex;
+            justify-content: end;
+            align-items: center;
+
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 500;
+                letter-spacing: .2rem;
+                color: $color8;
+                text-shadow: 1px 1px 50px white;
+                text-align: end;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color5;
+                font-weight: 500;
+            }
+        }
+
+        .sec-e2{
+            grid-area: sec-e2;
+            display: grid;
+            grid-template-areas: "e-1 e-2 e-3";
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto;
+            gap: 2rem;
+
+            .box{
+                display: flex;
+                justify-content: center;
+                align-items: start;
+                border: 3px dotted transparent;
+                border-radius: 1rem;
+                transition: all .3s ease-in-out;
+                padding: 1rem;
+                
+                a{
+                    padding: 1rem;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1rem;
+                    text-decoration: none;
+                    color: $color8;
+                    width: 100%;
+
+                    .box-img{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        
+                        img{
+                            object-fit: cover;
+                            height: 10rem;
+                            width: 10rem;
+                            border-radius: 100%;
+                            background: transparent;
+                            transition: all .2s ease-in-out;
+                        }
+                    }
+                    .box-titulo{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 100%;
+                        h4{
+                            font-family: 'Caveat';
+                            font-size: 2rem;
+                            text-align: center;
+                            color: $color8;
+                        }
+                    }
+                    .box-texto{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        
+                        ul li{
+                            font-weight: 100;
+                        }
+                        p{
+                            font-family: 'Fira Code', monospace;
+                            font-weight: 100;
+                            text-align: justify;
+                            overflow-wrap: break-word;
+                            hyphens: auto;
+                            color: $color8;
+                        }
+                    }
+                }
+            }
+            .box:hover{
+                border: 3px dotted rgb(74, 87, 89, .5);
+                border-radius: 1rem;
+                background: transparent;
+                img{
+                    height: 10rem;
+                    width: 10rem;
+                    border-radius: 100%;
+                }
+                .img-1{
+                    background-color: rgb(192, 153, 106, .3);
+                }
+                .img-2{
+                    background-color: rgb(182, 179, 185, .5);
+                }
+                .img-3{
+                    background-color: rgb(196, 173, 169, .5);
+                }
+            }
+
+            .e-1{
+                grid-area: e-1;
+                background-color: rgb(192, 153, 106, .5);
+            }
+            .e-2{
+                grid-area: e-2;
+                background-color: rgb(182, 179, 185, .5);
+            }
+            .e-3{
+                grid-area: e-3;
+                background-color: rgb(196, 173, 169, .5);
+            }
+        }
+    }
+
+    .sec-f{
+        padding: 10rem 4rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4rem;
+        background: rgb(192, 153, 106, .1);
+
+        .sec-f1{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            h3{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                color: $color8;
+                text-align: center;
+            }
+            p{
+                font-family: 'Caveat';
+                font-size: 3rem;
+                color: $color8;
+                text-align: center;
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color1;
+                font-weight: 500;
+            }
+        }
+        .sec-f2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+
+            .box{
+                padding: 1rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 1rem;               
+                height: 14rem;
+                aspect-ratio: 1/1;
+                transition: all .3s ease-in-out;
+                
+                h4{
+                    grid-area: h4;
+                    font-family: 'Caveat';
+                    font-size: 2rem;
+                    font-weight: 100;
+                    transition: all .3s ease-in-out;
+                    color: $color8;
+                    text-align: center;
+                }
+                .div-texto{
+                    grid-area: div-texto;
+                    display: flex;
+                    justify-content: center;
+                    align-self: center;
+                    p{
+                        font-family: 'Fira Code', monospace;
+                        font-size: 1rem;
+                        font-weight: 100;
+                        text-align: center;
+                        color: $color8;
+                        transition: all .3s ease-in-out;
+                    }
+                }
+            }
+            
+            .f-1{
+                background-color: rgb(196, 173, 169, .3);
+                border: 3px dotted transparent;
+                border-radius: 1rem;
+                &:hover{
+                    border: 3px dotted white;
+                    h4{
+                        font-weight: 600;
+                    }
+                    p{
+                        font-weight: 300;
+                    }
+                }
+            }
+            .f-2{
+                border: 3px dotted rgb(74, 87, 89, .3);
+                border-radius: 1rem;
+                &:hover{
+                    border: 3px dotted white;
+                    background-color: rgb(192, 153, 106, .3);
+                    h4{
+                        font-weight: 600;
+                    }
+                    p{
+                        font-weight: 300;
+                    }
+                }
+            }
+            .f-3{
+                background-color: rgb(169, 197, 176, .3);
+                border: 3px dotted transparent;
+                border-radius: 1rem;
+                &:hover{
+                    border: 3px dotted white;
+                    h4{
+                        font-weight: 600;
+                    }
+                    p{
+                        font-weight: 300;
+                    }
+                }
+            }
+            .f-4{
+                border: 3px dotted rgb(74, 87, 89, .3);
+                border-radius: 1rem;
+                &:hover{
+                    border: 3px dotted white;
+                    background-color: rgb(182, 179, 185, .3);
+                    h4{
+                        font-weight: 600;
+                    }
+                    p{
+                        font-weight: 300;
+                    }
+                }
+            }
+        }
+        .sec-f3{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .btn{
+                padding: 1rem 6rem;
+                background-color: rgb(192, 153, 106, .7);
+                border: 3px dotted rgb(185, 143, 143, 0);
+                border-radius: 10rem;
+                a{
+                    font-family: 'Fira Code';
+                    font-size: 1.2rem;
+                    font-weight: 200;
+                    letter-spacing: .2rem;
+                    text-transform: uppercase;
+                    text-decoration: none;
+                    color: white;
+                    transition: all .3s ease-in-out;
+                }
+                &:hover{
+                    background-color: rgb(192, 153, 106, .7);
+                    border: 3px dotted white;
+                    a{
+                        font-weight: 500;
+                    }
+                }
+            }
+        }
+    }
+
+    .sec-g{
+        padding: 10rem 4rem;
+        display: grid;
+        grid-template-areas: "sec-g1 sec-g2" "sec-g3 sec-g3";
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 1fr;
+        row-gap: 6rem;
+        column-gap: 2rem;
+
+        .sec-g1{
+            grid-area: sec-g1;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            
+            h3, span{
+                font-family: 'Beatrix Antiqua', sans-serif;
+                font-size: 2.5rem;
+                font-weight: 400;
+                text-align: start;
+                color: $color8;
+
+                span{
+                    font-weight: 100;
+                }
+            }
+            .texto-hover .letra-hover {
+                font: inherit;
+                letter-spacing: inherit;
+                line-height: inherit;
+                color: inherit;
+                transition: color 0.2s ease;
+            }
+
+            .texto-hover .letra-hover:hover {
+                color: $color1;
+                font-weight: 500;
+            }
+        }
+
+        .sec-g2{
+            grid-area: sec-g2;
+            display: grid;
+            grid-template-areas: "g1 g2 g3 g4";
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+
+            .box{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                height: 12rem;
+                padding: 1rem;
+                border-radius: 1rem;
+                color: $color8;
+                
+                h4{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-family: 'Caveat';
+                    font-size: 2rem;
+                    font-weight: 500;
+                }
+                
+                .desc-g{
+                    padding: .5rem;
+                    display: none;
+                    justify-content: center;
+                    align-items: center;
+                    
+                    p{
+                        font-family: 'Fira Code';
+                        font-size: 1rem;
+                        font-weight: 100;
+                        color: $color8;
+                        text-align: start;
+                        overflow-wrap: break-word;
+                    }
+                }
+            }
+
+            .g1{
+                grid-area: g1;
+                background-color: rgb(208, 242, 217, .3);
+                @keyframes aparecer {
+                    from{
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                    to{
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                @keyframes desaparecer {
+                    from {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+
+                    to {
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                }
+;
+            }
+            .g2{
+                grid-area: g2;
+                background-color: rgb(182, 179, 185, .3);
+                @keyframes aparecer {
+                    from{
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                    to{
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                @keyframes desaparecer {
+                    from {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+
+                    to {
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                }
+            }
+            .g3{
+                grid-area: g3;
+                background-color: rgb(196, 173, 169, .3);
+                @keyframes aparecer {
+                    from{
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                    to{
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                @keyframes desaparecer {
+                    from {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+
+                    to {
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                }
+            }
+            .g4{
+                grid-area: g4;
+                background-color: rgb(192, 153, 106, .3);
+                @keyframes aparecer {
+                    from{
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                    to{
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                @keyframes desaparecer {
+                    from {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+
+                    to {
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
+                }
+            }
+        }
+    }
+
+}
