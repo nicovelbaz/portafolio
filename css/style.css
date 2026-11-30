@@ -1240,13 +1240,13 @@ html {
   background-position: 50% 0;
 }
 .main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b .box-b-tienda {
-  background-image: url("/img/prototipo-tienda.png");
+  background-image: url("../img/prototipo-tienda.png");
 }
 .main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b .box-b-turismo {
-  background-image: url("/img/prototipo-turismo.png");
+  background-image: url("../img/prototipo-turismo.png");
 }
 .main-portafolio .sec-k .sec-k2 .box-wrap .box .box-b .box-b-cafeteria {
-  background-image: url("/img/prototipo-cafeteria.png");
+  background-image: url("../img/prototipo-cafeteria.png");
 }
 .main-portafolio .sec-k .sec-k2 .box-wrap:hover .box {
   transform: rotateY(180deg);
